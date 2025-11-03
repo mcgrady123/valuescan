@@ -35,3 +35,5 @@ six>=1.16.0             # Python 2/3 兼容性
 # 注意：
 #   - python-binance 在某些环境下不会自动安装其依赖
 #   - 如遇到 ModuleNotFoundError，请确认已安装上述所有依赖
+
+#测试
